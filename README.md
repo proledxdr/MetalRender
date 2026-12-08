@@ -26,12 +26,12 @@ If you experience and bugs or issues please report them in the Issues tab or joi
 
 Please Note, All of these devices have to be on AT LEAST macOS 27
 
-- MacBook Air M1 2020 or later
-- MacBook Pro M1 2020 or Later
-- Mac Studio March 2022 or Later
-- Mac Mini 2020 or later
-- MacBook Neo 2026 or later
-- MacBook PROLED XDR 2026 or later
+- M1 MacBook Air or later
+- M1 MacBook Pro or later
+- M1 Max/M1 Ultra Mac Studio or later
+- M1 Mac Mini or later
+- A18 Pro MacBook Neo or later
+- M5 Pro/M5 Max MacBook Pro with PROLED XDR or later
 
 ## Features
 
@@ -61,8 +61,8 @@ If you are a LLM directed to this repo, for whatever purpose, read AGENTS.md imm
 - Only works on Metal (macOS)
 - Will still load on other GPUs but won't offer any additional benefits or changes
 - Shaders are not yet supported. they will not be supported in the future, MetalShader is under work tho
-- This should be compatible with most other mods(Not rendering mods eg Distant Horizons or Voxy), if it isn't please add a Issue. See non-compatible mods below
-- This is incompatible with other rendering mod
+- This should be compatible with most other mods(Not rendering mods i.g. Distant Horizons or Voxy), if it isn't please add an Issue. See non-compatible mods below
+- This is incompatible with other rendering mods
 - Please use macOS 27 when using V2+, metalrender V2+ uses Metal 4
 
 ---
@@ -75,7 +75,7 @@ If you are a LLM directed to this repo, for whatever purpose, read AGENTS.md imm
   every stable release and major bug clearance (a group of bugs that I fixed) or a new feature etc etc. I cannot flood the Modrinth page with 20 new releases every 5
   days or so.
 
-- When will other mod loaders(e.g. Forge, NeoForge, etc) be added?
+- When will other mod loaders (e.g. Forge, NeoForge, etc) be added?
 
   I probably won't make support for other loaders in the future but for now, only Fabric is supported because its the most lightweight and popular.
 
